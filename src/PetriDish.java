@@ -1,4 +1,3 @@
-/** A fixed-capacity array of microbes advanced one tick at a time. */
 public class PetriDish {
     private final String label;
     private final Microbe[] slots;
