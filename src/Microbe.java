@@ -1,4 +1,3 @@
-/** A single microbe with validated state and simple energy rules. */
 public class Microbe {
     private String name;
     private final String species;
