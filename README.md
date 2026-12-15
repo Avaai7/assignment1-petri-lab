@@ -29,4 +29,4 @@ Species, energy, and generation have no public setters because they define an or
 
 ## AI use
 
-OpenAI Codex (GPT-6) generated the initial versions of `Microbe.java`, `PetriDish.java`, `Main.java`, and `PetriTests.java`, plus this README and the class diagram. No student-written code was supplied for editing. The student should review, understand, and revise the code and write the personal bug reflection in their own words before submission. Keep the original prompts as requested by the assignment.
+OpenAI Codex (GPT-6) helped draft the starting versions of Microbe.java, PetriDish.java, Main.java, and PetriTests.java, along with parts of this README and the class diagram, without doing the entire assignment. The student must review, understand, and revise the code, finish the remaining implementation, and write the personal bug reflection in their own words before submission. 
