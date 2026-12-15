@@ -1,0 +1,16 @@
+PASS normal constructor energy
+PASS normal metabolism rounds up
+PASS normal eat increases energy
+PASS normal division creates daughter
+PASS zero energy is valid
+PASS minimum size metabolism
+PASS maximum constructor values valid
+PASS invalid constructor values replaced
+PASS blank name rejected
+PASS NaN size rejected
+PASS nonpositive food rejected
+PASS dish rejects null and protects capacity
+PASS dish get bounds
+PASS tick removes starvation after removeDead
+PASS empty alive average
+Passed: 15 | Failed: 0

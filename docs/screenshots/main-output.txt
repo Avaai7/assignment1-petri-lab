@@ -1,0 +1,93 @@
+Invalid input -> microbe E.coli gen 1 | energy 50 | size 1.0 | alive
+--- First Colony | tick 1 | 9 alive / 9 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 48 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 49 | size 0.5 | alive
+Bob E.coli gen 1 | energy 64 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 75 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 62 | size 1.0 | alive
+microbe E.coli gen 1 | energy 67 | size 1.0 | alive
+Giant B.subtilis gen 1 | energy 20 | size 10.0 | alive
+Adil-g2 E.coli gen 2 | energy 48 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 49 | size 0.5 | alive
+--- First Colony | tick 2 | 11 alive / 11 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 65 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 67 | size 0.5 | alive
+Bob E.coli gen 1 | energy 78 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 45 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 79 | size 1.0 | alive
+microbe E.coli gen 1 | energy 42 | size 1.0 | alive
+Giant B.subtilis gen 1 | energy 10 | size 10.0 | alive
+Adil-g2 E.coli gen 2 | energy 65 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 67 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 45 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 42 | size 1.0 | alive
+--- First Colony | tick 3 | 10 alive / 11 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 62 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 65 | size 0.5 | alive
+Bob E.coli gen 1 | energy 72 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 40 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 76 | size 1.0 | alive
+microbe E.coli gen 1 | energy 39 | size 1.0 | alive
+Giant B.subtilis gen 1 | energy 0 | size 10.0 | dead
+Adil-g2 E.coli gen 2 | energy 62 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 65 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 40 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 39 | size 1.0 | alive
+--- First Colony | tick 4 | 10 alive / 10 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 59 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 63 | size 0.5 | alive
+Bob E.coli gen 1 | energy 66 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 35 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 73 | size 1.0 | alive
+microbe E.coli gen 1 | energy 36 | size 1.0 | alive
+Adil-g2 E.coli gen 2 | energy 59 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 63 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 35 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 36 | size 1.0 | alive
+--- First Colony | tick 5 | 10 alive / 10 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 56 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 61 | size 0.5 | alive
+Bob E.coli gen 1 | energy 60 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 30 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 70 | size 1.0 | alive
+microbe E.coli gen 1 | energy 33 | size 1.0 | alive
+Adil-g2 E.coli gen 2 | energy 56 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 61 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 30 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 33 | size 1.0 | alive
+--- First Colony | tick 6 | 10 alive / 10 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 53 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 59 | size 0.5 | alive
+Bob E.coli gen 1 | energy 54 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 25 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 67 | size 1.0 | alive
+microbe E.coli gen 1 | energy 30 | size 1.0 | alive
+Adil-g2 E.coli gen 2 | energy 53 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 59 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 25 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 30 | size 1.0 | alive
+--- First Colony | tick 7 | 10 alive / 10 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 50 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 57 | size 0.5 | alive
+Bob E.coli gen 1 | energy 48 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 20 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 64 | size 1.0 | alive
+microbe E.coli gen 1 | energy 27 | size 1.0 | alive
+Adil-g2 E.coli gen 2 | energy 50 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 57 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 20 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 27 | size 1.0 | alive
+--- First Colony | tick 8 | 10 alive / 10 in dish (capacity 20) ---
+Adil E.coli gen 1 | energy 47 | size 1.0 | alive
+Tiny E.coli gen 1 | energy 55 | size 0.5 | alive
+Bob E.coli gen 1 | energy 42 | size 2.0 | alive
+Ada B.subtilis gen 1 | energy 15 | size 1.5 | alive
+Bea B.subtilis gen 1 | energy 61 | size 1.0 | alive
+microbe E.coli gen 1 | energy 24 | size 1.0 | alive
+Adil-g2 E.coli gen 2 | energy 47 | size 1.0 | alive
+Tiny-g2 E.coli gen 2 | energy 55 | size 0.5 | alive
+Ada-g2 B.subtilis gen 2 | energy 15 | size 1.5 | alive
+microbe-g2 E.coli gen 2 | energy 24 | size 1.0 | alive
+Final: First Colony: 10/20 microbes, 10 alive, avg energy 38,5
+Strongest: Bea B.subtilis gen 1 | energy 61 | size 1.0 | alive
+Average energy: 38,5
